@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+google-generativeai
+requests
+pydantic
+python-jose
+passlib
+bcrypt==4.1.2
+python-multipart
